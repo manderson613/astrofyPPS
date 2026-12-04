@@ -43,3 +43,4 @@
 /point-store https://www.etsy.com/shop/PaleoPoetStudios 302
 /products/:splat https://paleopoet.com/ 302
 /collections/:splat https://paleopoet.com/ 302
+
